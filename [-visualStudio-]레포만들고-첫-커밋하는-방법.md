@@ -32,3 +32,13 @@ build | 빌드 관련 파일 수정 (webpack, vite, gradle 등)
 # 7. main 브랜치로 푸시 (기본 브랜치가 main일 경우)
 git branch -M main
 git push -u origin main
+
+######################
+# 커밋메세지 줄나눔
+git commit -m "feat: 사용자 등록 기능 추가
+- frontend: 회원가입 폼 제작 및 유효성 검사
+- backend: 회원가입 API, DB 연동"
+
+# 커밋 메시지 수정
+git commit --amend -m "변경할 커밋 메시지"
+git push --force
