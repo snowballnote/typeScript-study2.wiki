@@ -25,3 +25,13 @@ build | 빌드 관련 파일 수정 (webpack, vite, gradle 등)
 
 **#4 GitHub에 푸시**
 git push origin main
+
+######################
+# 커밋메세지 줄나눔
+git commit -m "feat: 사용자 등록 기능 추가
+- frontend: 회원가입 폼 제작 및 유효성 검사
+- backend: 회원가입 API, DB 연동"
+
+# 커밋 메시지 수정
+git commit --amend -m "변경할 커밋 메시지"
+git push --force
