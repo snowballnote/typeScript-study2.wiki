@@ -11,8 +11,10 @@ git init
 **# 4. GitHub 원격 저장소 연결**
 git remote add origin https://github.com/your-username/my-new-project.git
 
-# 5. Git에 모든 파일 추가
-git add .
+# 5. 파일 추가 (중요)
+# ❌ git add .
+# ✅ 실제 프로젝트 폴더만 명시적으로 추가
+git add openai0113 react-frontend
 
 **# 6. 첫 커밋**
 git commit -m "feat: 초기 프로젝트 설정"
